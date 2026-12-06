@@ -1,0 +1,14 @@
+# geo-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [geo-kit](https://docs.rs/geo-kit): v?, 
+
+## Docs
+
+- [geo-kit site](https://geo-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/geo-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
