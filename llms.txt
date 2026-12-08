@@ -1,10 +1,10 @@
 # geo-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Typed newtypes for validated geo primitives: postcodes, country codes, coordinates, addresses. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [geo-kit](https://docs.rs/geo-kit): v?, 
+- [geo-kit](https://docs.rs/geo-kit): v1.1.2, Typed newtypes for validated geo primitives: postcodes, country codes, coordinates, addresses
 
 ## Docs
 
