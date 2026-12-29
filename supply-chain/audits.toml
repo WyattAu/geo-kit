@@ -1,4 +1,38 @@
 
 # cargo-vet audits file
 
-[audits]
+[[audits.geo-kit]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.1.2"
+notes = "serde lockfile refresh (batch RS4a)"
+
+[[audits.pin-project-lite]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "0.2.19"
+notes = "serde lockfile refresh (batch RS4a)"
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+notes = "serde lockfile refresh (batch RS4a)"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+notes = "serde lockfile refresh (batch RS4a)"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+notes = "serde lockfile refresh (batch RS4a)"
+
+[[audits.serde_json]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.157"
+notes = "serde lockfile refresh (batch RS4a)"
